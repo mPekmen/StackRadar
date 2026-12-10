@@ -10,14 +10,20 @@ StackRadar is a planned, self-hostable, open-source developer operations hub for
 
 Independent developers and small teams managing multiple websites or services and wanting one practical place to see what changed, what broke, and what needs attention.
 
-## Proposed first release (MVP)
+## Proposed early releases
+
+**v0.1 — core monitoring**
 
 - Register and organize services and HTTP(S) endpoints.
 - Periodically check endpoint health and latency, with timeout handling.
-- Store a limited history of checks and display recent status.
-- Track TLS certificate expiry and alert before expiration.
-- Send configurable notifications with cooldown and recovery events.
-- Provide a small accessible dashboard and documented self-hosting setup.
+- Store a limited history of checks and display recent status in a small accessible dashboard.
+
+**v0.2 — monitoring and alerting extensions**
+
+- Track TLS certificate expiry and DNS changes.
+- Send configurable notifications with cooldown and recovery events, including alerts before certificate expiration.
+
+Self-hosting and installation documentation remain project goals. See the roadmap for subsequent milestones, including the secure self-hosted v1.0 release. The MVP scope remains provisional pending discovery.
 
 **Not in the MVP:** full log aggregation, APM, synthetic browser monitoring, multi-tenant SaaS billing, or unlimited external probing.
 
