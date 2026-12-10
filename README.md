@@ -33,6 +33,8 @@ Independent developers and small teams managing multiple websites or services an
 
 See [the roadmap](docs/roadmap.md), [initial architecture notes](docs/architecture.md), and [GitHub Issues](../../issues).
 
+Before proposing changes, read the [contribution guidelines](CONTRIBUTING.md).
+
 ## License
 
 A license has **not been selected yet**. Public source visibility does not by itself grant a right to reuse the code when implementation begins.
